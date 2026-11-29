@@ -10,6 +10,12 @@
       "type": "TXT",
       "name": "_vercel",
       "value": "vc-domain-verify=zaxius.sang.ceo,c161d3718a2b61a85097"
+    },
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=zaxius.sang.ceo,c161d3718a2b61a85097",
+      "at": "apex"
     }
   ]
 }
