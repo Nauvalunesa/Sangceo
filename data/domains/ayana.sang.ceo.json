@@ -1,0 +1,15 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "ayana",
+  "owner": "pajarr10",
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=ayana.sang.ceo,620ee3e1dc4aa7a507f6"
+    }
+  ]
+}
