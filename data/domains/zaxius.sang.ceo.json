@@ -1,0 +1,15 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "zaxius",
+  "owner": "MichaelWens",
+  "records": {
+    "CNAME": "7b3523b08c44e2cc.vercel-dns-017.com"
+  },
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=zaxius.sang.ceo,c161d3718a2b61a85097"
+    }
+  ]
+}
