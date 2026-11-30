@@ -1,0 +1,8 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "dhanyydev",
+  "owner": "dhanyy-dev",
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
