@@ -1,0 +1,15 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "ating",
+  "owner": "wtmsdrjt",
+  "records": {
+    "CNAME": "d08086e5f229ea8c.vercel-dns-017.com"
+  },
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=ating.sang.ceo,1ccd6223a56112d4cde4"
+    }
+  ]
+}
