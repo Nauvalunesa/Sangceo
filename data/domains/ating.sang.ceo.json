@@ -10,6 +10,12 @@
       "type": "TXT",
       "name": "_vercel",
       "value": "vc-domain-verify=ating.sang.ceo,1ccd6223a56112d4cde4"
+    },
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=ating.sang.ceo,1ccd6223a56112d4cde4",
+      "at": "apex"
     }
   ]
 }
