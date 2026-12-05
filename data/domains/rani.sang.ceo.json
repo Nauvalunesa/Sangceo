@@ -1,0 +1,16 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "rani",
+  "owner": "HamzBotzzzzz",
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=rani.sang.ceo,ce73e2872bdd477b7add",
+      "at": "apex"
+    }
+  ]
+}
