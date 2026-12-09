@@ -1,9 +1,0 @@
-{
-  "domain": "sang.ceo",
-  "subdomain": "iyan.us",
-  "owner": "iyannsysu",
-  "records": { "CNAME": "cname.vercel-dns.com" },
-  "extra": [
-    { "type": "TXT", "name": "_vercel", "at": "apex", "value": "vc-domain-verify=iyan.us.sang.ceo,63328f03c1bfe725d0ca" }
-  ]
-}
