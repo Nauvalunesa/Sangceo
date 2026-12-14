@@ -1,0 +1,9 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "myhost",
+  "owner": "reinzz556",
+  "records": {
+    "A": "64.235.41.53"
+  },
+  "proxy": true
+}
