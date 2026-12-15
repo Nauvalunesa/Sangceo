@@ -5,5 +5,12 @@
   "records": {
     "A": "64.235.41.53"
   },
-  "proxy": true
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=myhost.sang.ceo,cd3e2e1f09daa29e1a14",
+      "at": "apex"
+    }
+  ]
 }
