@@ -5,5 +5,13 @@
   "records": {
     "A": "64.235.41.53"
   },
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "17",
+      "at": "apex"
+    }
+  ],
   "proxy": true
 }
