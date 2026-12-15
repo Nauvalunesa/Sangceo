@@ -3,7 +3,7 @@
   "subdomain": "myhost",
   "owner": "reinzz556",
   "records": {
-    "A": "64.235.41.53"
+    "CNAME": "d37e6a1f447cceb3.vercel-dns-017.com"
   },
   "extra": [
     {
