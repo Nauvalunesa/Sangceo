@@ -1,0 +1,10 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "aksara",
+  "owner": "duniand",
+  "description": "xixixi",
+  "records": {
+    "CNAME": "aksarasangceo.pages.dev"
+  },
+  "proxy": true
+}
