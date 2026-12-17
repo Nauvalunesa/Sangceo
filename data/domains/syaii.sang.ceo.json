@@ -1,0 +1,9 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "syaii",
+  "owner": "lt-syaii",
+  "records": {
+    "CNAME": "lt-syaii.github.io"
+  },
+  "proxy": true
+}
