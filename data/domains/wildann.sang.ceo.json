@@ -3,6 +3,6 @@
   "subdomain": "wildann",
   "owner": "browil444",
   "records": {
-    "CNAME": "browil444.github.io"
+    "A": "103.190.0.15"
   }
 }
