@@ -3,7 +3,7 @@
   "subdomain": "adam",
   "owner": "adamnursetyawan3",
   "records": {
-    "CNAME": "7aa444ca-c8e3-4a1e-9dbf-02e0086ffcd8.cfargotunnel.com"
+    "CNAME": "cname.vercel-dns.com"
   },
   "proxy": true
 }
