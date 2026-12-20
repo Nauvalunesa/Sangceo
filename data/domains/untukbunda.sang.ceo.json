@@ -1,0 +1,8 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "untukbunda",
+  "owner": "someonelahhh",
+  "records": {
+    "TXT": "vc-domain-verify=sang.ceo,cef4c5e853cd9dd4cd13"
+  }
+}
