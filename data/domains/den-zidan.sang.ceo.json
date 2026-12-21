@@ -10,6 +10,12 @@
       "type": "TXT",
       "name": "_vercel",
       "value": "vc-domain-verify=den-zidan.sang.ceo,43a7ea854f50707312d5"
+    },
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=den-zidan.sang.ceo,43a7ea854f50707312d5",
+      "at": "apex"
     }
   ]
 }
