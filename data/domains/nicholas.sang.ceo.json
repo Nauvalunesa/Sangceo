@@ -1,0 +1,8 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "nicholas",
+  "owner": "NicholasFerdinand",
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
