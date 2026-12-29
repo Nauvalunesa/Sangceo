@@ -1,0 +1,8 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "panel-public-aris",
+  "owner": "arisgtg",
+  "records": {
+    "CNAME": "75b22ebb-1acf-4d6e-a2d0-72dfe477915d.cfargotunnel.com"
+  }
+}
